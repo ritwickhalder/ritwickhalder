@@ -36,10 +36,10 @@ I've been building cool & useful web applications/extensions since more than 15 
 ## Current Web Projects 👨‍💻
 
 ▶️ **[SummaryTube.com](https://summarytube.com/)** : Summarize YouTube videos with AI, generate transcripts, and get advanced video analysis. ![users](https://img.shields.io/badge/6000+%20users-00838F) <br/>
-🧩 **[SessionManager.net](https://sessionmanager.net/)** : Save, organize, restore, and manage browser sessions, tabs, and bookmarks. ![users](https://img.shields.io/badge/3000+%20users-00838F) <br/>
+🧩 **[SessionManager.net](https://sessionmanager.net/)** : Save, organize, restore, and manage browser sessions, tabs, and bookmarks. ![users](https://img.shields.io/badge/2000+%20users-00838F) <br/>
 🌍 **[CentPage.com](https://www.centpage.com/)** : A customizable internet homepage and new-tab productivity dashboard. ![users](https://img.shields.io/badge/7000+%20users-00838F) <br/>
-✏️ **[EditPage.dev](https://editpage.dev/)** : A browser-based tool for editing and customizing web pages. ![users](https://img.shields.io/badge/3000+%20users-00838F)  <br/>
-🗄️ **[WebInternetArchive.com](https://webinternetarchive.com/)** : Explore archived web pages and access the history of websites.  ![users](https://img.shields.io/badge/4000+%20users-00838F)  <br/>
+✏️ **[EditPage.dev](https://editpage.dev/)** : A browser-based tool for editing and customizing web pages. ![users](https://img.shields.io/badge/4000+%20users-00838F)  <br/>
+🗄️ **[WebInternetArchive.com](https://webinternetarchive.com/)** : Explore archived web pages and access the history of websites.  ![users](https://img.shields.io/badge/5000+%20users-00838F)  <br/>
 💻 **[WebDeveloperTools.dev](https://webdevelopertools.dev/)** : 500+ web developer tools and utilities in one browser extension. <br/>
 🔗 **[Web3Lens.com](https://web3lens.com/)** : A blockchain and crypto search engine and web directory. <br/>
 👨‍💻 **[ritwick.com](https://ritwick.com/)** : My personal portfolio, blog, and collection of web tools. <br/>
