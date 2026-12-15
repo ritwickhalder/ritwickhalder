@@ -67,12 +67,12 @@ I've been building cool & useful web applications/extensions since more than 15 
 &emsp; --> **[WDT : Mozilla Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/web-developer-tools-dev/)** <br/>
 &emsp; --> **[WDT : Microsoft Edge Extension](https://microsoftedge.microsoft.com/addons/detail/web-developer-tools/hpjpbihjojicankcjjngcnobfemleplj)** <br/>
 
-🧩 **Web Archive Viewer** - View the archived version and history of any website. <br/> 
+🧩 **Web Archive Viewer** - View the archived version and history of any website. ![users](https://img.shields.io/badge/5000+%20users-00838F) <br/> 
 &emsp; --> **[WAV : Google Chrome Extension](https://chromewebstore.google.com/detail/web-archive-viewer-%E2%80%93-inte/fgfklknfijhflahngajfoagmoilakebp)** <br/> 
 &emsp; --> **[WAV : Mozilla Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/web-internet-archive-viewer/)** <br/>
 &emsp; --> **[WAV : Microsoft Edge Extension](https://microsoftedge.microsoft.com/addons/detail/web-archive-viewer-%E2%80%93-wayb/pifalngiecdabdhdjgdibkgehkmmaemp)**<br/>
 
-🧩 **Edit Webpage** - Chrome Extension to Edit content of any website with 50+ utilites. <br/> 
+🧩 **Edit Webpage** - Chrome Extension to Edit content of any website with 50+ utilites. ![users](https://img.shields.io/badge/4000+%20users-00838F) <br/> 
 &emsp; --> **[EditPage : Google Chrome Extension](https://chromewebstore.google.com/detail/edit-webpage/dcemlmncjcljhjfbijimcamijgfdgieb)** <br/>
 &emsp; --> **[EditPage : Mozilla Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/edit-page-visual-web-editor/)** <br/>
 &emsp; --> **[EditPage : Microsoft Edge Extension](https://microsoftedge.microsoft.com/addons/detail/joobaocbkihjpoijghmpifmnecpdcbaa)** <br/>
