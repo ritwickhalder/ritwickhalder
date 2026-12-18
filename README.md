@@ -24,18 +24,17 @@ I've been building cool & useful web applications/extensions since more than 15 
 ![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=node.js&logoColor=339933)
 ![HTML5](https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=1572B6)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-111111?style=flat-square&logo=tailwind-css&logoColor=38B2AC)
-![LLMs](https://img.shields.io/badge/LLMs-111111?style=flat-square)
-![Supabase](https://img.shields.io/badge/Supabase-111111?style=flat-square)
+![Tailwind](https://img.shields.io/badge/Tailwind-111111?style=flat-square&logo=tailwind-css&logoColor=38B2AC)
+![Claude](https://img.shields.io/badge/claude-111111?style=flat-square&logo=claude)
 ![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white)
-![SaaS](https://img.shields.io/badge/SaaS-111111?style=flat-square)
+![SaaS](https://img.shields.io/badge/SaaS-111111?style=flat-square&logo=Sass)
 
 ---
 
 
 ## Current Web Projects 👨‍💻
 
-▶️ **[SummaryTube.com](https://summarytube.com/)** : Summarize YouTube videos with AI, generate transcripts, and get advanced video analysis. ![users](https://img.shields.io/badge/6000+%20users-00838F) <br/>
+▶️ **[SummaryTube.com](https://summarytube.com/)** : Summarize YouTube videos with AI, generate transcripts + advanced analysis. ![users](https://img.shields.io/badge/6000+%20users-00838F) <br/>
 🧩 **[SessionManager.net](https://sessionmanager.net/)** : Save, organize, restore, and manage browser sessions, tabs, and bookmarks. ![users](https://img.shields.io/badge/2000+%20users-00838F) <br/>
 🌍 **[CentPage.com](https://www.centpage.com/)** : A customizable internet homepage and new-tab productivity dashboard. ![users](https://img.shields.io/badge/7000+%20users-00838F) <br/>
 ✏️ **[EditPage.dev](https://editpage.dev/)** : A browser-based tool for editing and customizing web pages. ![users](https://img.shields.io/badge/4000+%20users-00838F)  <br/>
@@ -57,7 +56,7 @@ I've been building cool & useful web applications/extensions since more than 15 
 &emsp; --> **[SummaryTube : Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/summarytube-youtube-ai-summary/)** <br/>
 &emsp; --> **[SummaryTube : Microsoft Edge Extension](https://microsoftedge.microsoft.com/addons/detail/flmiodklfiddaogdmfphomfhdngcdmka)** <br/>
 
-🧩 **Centpage.com** - Turn every new chrome tab into a powerful productivity dashboard (internet homepage). ![users](https://img.shields.io/badge/7000+%20users-00838F)  <br/>
+🧩 **Centpage.com** - Turn every new tab into a powerful productivity dashboard (internet homepage). ![users](https://img.shields.io/badge/7000+%20users-00838F)  <br/>
 &emsp; --> **[CentPage : Google Chrome Extension](https://chromewebstore.google.com/detail/centpage-%E2%80%93-productivity-n/dalaljappljjfpdmkomolgejlfibccee)** <br/>
 &emsp; --> **[CentPage : Mozilla Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/centpage-productivity-new-tab/)** <br/>
 &emsp; --> **[CentPage : Microsoft Edge Extension](https://microsoftedge.microsoft.com/addons/detail/ppeecjnlmeobdgkgfpneoieehaphikoo)** <br/>
