@@ -25,8 +25,9 @@ I've been building cool & useful web applications/extensions since more than 15 
 ![HTML5](https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=1572B6)
 ![Tailwind](https://img.shields.io/badge/Tailwind-111111?style=flat-square&logo=tailwind-css&logoColor=38B2AC)
-![Claude](https://img.shields.io/badge/claude-111111?style=flat-square&logo=claude)
 ![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-111111?style=flat-square&logo=neon&logoColor=E34F26)
+![Claude](https://img.shields.io/badge/Claude-111111?style=flat-square&logo=claude)
 ![SaaS](https://img.shields.io/badge/SaaS-111111?style=flat-square&logo=Sass)
 
 ---
